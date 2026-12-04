@@ -1,0 +1,55 @@
+
+{
+  "display_information": {
+    "name": "Country API Demo",
+    "description": "Fetch country information from an external API"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "Country API Bot",
+      "always_online": false
+    }
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": []
+    }
+  },
+  "settings": {
+    "org_deploy_enabled": true,
+    "socket_mode_enabled": true,
+    "token_rotation_enabled": false,
+    "function_runtime": "remote",
+    "event_subscriptions": {
+      "bot_events": [
+        "function_executed"
+      ]
+    }
+  },
+  "functions": {
+    "country_api_step": {
+      "title": "Get Country Information",
+      "description": "Fetch capital and region using REST Countries API",
+      "input_parameters": {
+        "country_name": {
+          "type": "string",
+          "title": "Country Name",
+          "description": "Enter a country name",
+          "is_required": true
+        }
+      },
+      "output_parameters": {
+        "capital": {
+          "type": "string",
+          "title": "Capital",
+          "description": "Capital city of the country"
+        },
+        "region": {
+          "type": "string",
+          "title": "Region",
+          "description": "Geographical region"
+        }
+      }
+    }
+  }
+}

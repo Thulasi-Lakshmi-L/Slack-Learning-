@@ -1,0 +1,47 @@
+[
+  {
+    "id": "09c140a7",
+    "user_id": "U0CN708HE8G",
+    "account": "Acme Corp",
+    "opp_value": 50000.0,
+    "discount_pct": 40.0,
+    "justification": "Testing max discount validation",
+    "status": "Approved"
+  },
+  {
+    "id": "0e6b6814",
+    "user_id": "U0CN708HE8G",
+    "account": "Acme Corp",
+    "opp_value": 50000.0,
+    "discount_pct": 14.0,
+    "justification": "Annual enterprise renewal commitment",
+    "status": "Auto-Approved"
+  },
+  {
+    "id": "e999afb7",
+    "user_id": "U0CN708HE8G",
+    "account": "abc",
+    "opp_value": 5000.0,
+    "discount_pct": 10.0,
+    "justification": "need discount",
+    "status": "Auto-Approved"
+  },
+  {
+    "id": "0636d785",
+    "user_id": "U0CN708HE8G",
+    "account": "abc",
+    "opp_value": 50000.0,
+    "discount_pct": 30.0,
+    "justification": "need discount",
+    "status": "Approved"
+  },
+  {
+    "id": "a4ade2bf",
+    "user_id": "U0CN708HE8G",
+    "account": "Demo",
+    "opp_value": 100000.0,
+    "discount_pct": 35.0,
+    "justification": "good discount price",
+    "status": "Rejected"
+  }
+]
