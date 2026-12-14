@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/slack/events", "destination": "/api/index.py" },
+    { "source": "/", "destination": "/api/index.py" }
+  ]
+}
